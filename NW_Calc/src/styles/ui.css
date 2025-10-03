@@ -1,0 +1,33 @@
+/* Делаем утилиты Tailwind видимыми в этом файле */
+@reference "tailwindcss";
+
+/* ====== общие переиспользуемые классы ====== */
+
+/* Контейнеры/секции */
+.section     { @apply bg-white border-0 rounded-lg shadow-md; }
+.section-h   { @apply flex items-center justify-between mb-3; padding-left: 10px }
+.card-body   { @apply p-4; }
+
+/* Заглушки/рамки для «позже» */
+.section-dashed { @apply border border-double rounded-md grid place-items-center text-neutral-500; }
+
+/* Кнопки (база + модификаторы) */
+.btn        { @apply inline-flex items-center justify-center rounded-sm border-0 px-4 py-2 text-sm transition; }
+.btn-ghost  { @apply bg-slate-900 text-white hover:bg-slate-600 hover:text-white;margin-top: 10px;margin-right: 10px; }
+.btn-dark   { @apply bg-slate-900 text-white hover:bg-slate-600 hover:text-white;margin-top: 10px;margin-right: 10px; }
+.btn-danger { @apply bg-red-600 text-white hover:bg-red-700; }
+
+/* Инпуты */
+.input     { @apply w-full rounded-lg border-b-blue-700 border-b px-3 py-2 text-sm shadow-md; }
+.input-num { @apply w-full rounded-lg border-b-emerald-800 border-b px-3 py-2 text-sm text-right; }
+
+/* Таблица */
+.th-sticky { @apply bg-neutral-100 sticky top-0 z-10; }
+
+/* Неброский паттерн (можно вешать на блоки/страницу) */
+.bg-pattern {
+  background-image: radial-gradient(rgba(0,0,0,.04) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.font-semibold { font-weight: 600; margin-left: 20px; margin-top: 10px;}
